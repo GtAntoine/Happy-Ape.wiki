@@ -22,5 +22,5 @@ Le framework utilisé pour l'interface est le Kendo UI Core.
 
 ## Plug-ins
 Un certain nombre de plug-ins sont installés.
-pushwoosh plugin utilisé pour envoyer les notifications
-social plugin pour le partage des applications.
+Pushwoosh plugin utilisé pour envoyer les notifications.
+Social plugin pour le partage des news sur les réseaux sociaux en utilisant les fonctionnalités native du smartphone.
