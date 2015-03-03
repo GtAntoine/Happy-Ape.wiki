@@ -1,6 +1,6 @@
 Welcome to the Happy-Ape wiki!
 
-# Principe générale
+# Principe général
 Application de news légendaires composée de deux pages.
 Une page d'accueil avec une bébête qui affiche la dernière news.
 Une page affichant la liste des dernières news sur une semaine (infinity scroll?)
